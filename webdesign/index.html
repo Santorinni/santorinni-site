@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Santorinni® — Web Design</title>
+<meta name="description" content="Santorinni — web design criativo, interação e sites guiados por motion.">
+<meta property="og:title" content="Santorinni® — Web Design">
+<meta property="og:description" content="Experiências digitais construídas com design, motion e tecnologia.">
+<meta property="og:image" content="https://santorinni.net/webdesign/share.jpg">
+<meta property="og:url" content="https://santorinni.net/webdesign/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F1ECE3">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.lang=localStorage.getItem('lang')==='en'?'en':'pt-BR';
+/* theme before paint: saved choice, else the system's */
+document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');</script>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Pular para o conteúdo</a>
+
+<header class="bar">
+  <a class="mark" href="./" aria-label="Santorinni Web Design, início" data-i18n-aria="home">Santorinni<sup>®</sup></a>
+  <button class="theme" type="button" aria-pressed="false"><i aria-hidden="true"></i><span>Noite</span></button>
+  <button class="lang" type="button" lang="en" aria-label="Switch to English">EN</button>
+  <p class="disc" data-i18n="disc">Web Design<br>Interação — Motion</p>
+  <nav class="menu" id="menu" aria-label="Principal" data-i18n-aria="nav">
+    <a href="#clients" data-i18n="n1"><i>01</i>Clientes</a>
+    <a href="#works" data-i18n="n2"><i>02</i>Trabalhos</a>
+    <a href="#services" data-i18n="n3"><i>03</i>Serviços</a>
+    <a href="#about" data-i18n="n4"><i>04</i>Sobre</a>
+    <a href="#contact" data-i18n="n5"><i>05</i>Contato</a>
+  </nav>
+  <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="h1">
+    <canvas class="gl" aria-hidden="true"></canvas>
+    <div class="fallback" aria-hidden="true"></div>
+
+    <h1 id="h1">
+      <span class="ln"><span data-i18n="h1a"><span class="w">A</span> <span class="w">web</span> <span class="w">é</span></span></span>
+      <span class="ln"><span data-i18n="h1b"><span class="w">um</span> <span class="w">espaço</span></span></span>
+      <span class="ln"><span data-i18n="h1c"><span class="w o">criativo.</span></span></span>
+    </h1>
+
+    <div class="foot">
+      <p class="lede" data-i18n="lede">Landing pages e sites desenhados por um motion designer — feitos para serem lidos, sentidos e lembrados.</p>
+      <div class="cta">
+        <a class="btn solid" href="#works" data-i18n="cta1">Ver trabalhos</a>
+        <a class="btn line" href="mailto:contact@santorinni.net" data-i18n="cta2">Iniciar um projeto</a>
+      </div>
+    </div>
+
+    <!-- The timeline: the page as a sequence of chapters; the playhead follows the scroll -->
+    <div class="ruler" aria-hidden="true">
+      <span class="tc">00:00:00:00</span>
+      <div class="track">
+        <span class="ticks"></span>
+        <span class="mk" style="--x:0%">00 Intro</span>
+        <span class="mk" style="--x:20%" data-i18n="m1">01 Clientes</span>
+        <span class="mk" style="--x:40%" data-i18n="m2">02 Trabalhos</span>
+        <span class="mk" style="--x:60%" data-i18n="m3">03 Serviços</span>
+        <span class="mk" style="--x:80%" data-i18n="m4">04 Sobre</span>
+        <span class="mk end" style="--x:100%" data-i18n="m5">05 Contato</span>
+        <span class="playhead"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 CLIENTS -->
+  <section class="sec clients" id="clients" aria-labelledby="clients-h">
+    <div class="head">
+      <p class="tag" data-i18n="t1">01 — Clientes selecionados</p>
+      <h2 id="clients-h" class="reveal" data-i18n="h2a"><span>Marcas por trás das</span> <span>landing pages que desenhei.</span></h2>
+    </div>
+    <ul class="brands">
+      <li><span class="bn">Braskem</span><span class="bs" data-i18n="s1">Indústria petroquímica</span><span class="bt" data-i18n="unp">Landing page · Não publicada</span></li>
+      <li><span class="bn">Cora</span><span class="bs" data-i18n="s2">Banco digital</span><span class="bt" data-i18n="unp">Landing page · Não publicada</span></li>
+      <li><span class="bn">Mercedes-Benz</span><span class="bs" data-i18n="s3">Automotivo</span><span class="bt" data-i18n="pub">Landing page · Publicada</span></li>
+      <li><span class="bn">Prefeitura de São Caetano do Sul</span><span class="bs" data-i18n="s4">Setor público</span><span class="bt" data-i18n="pub">Landing page · Publicada</span></li>
+    </ul>
+  </section>
+
+  <!-- 02 WORKS: a pinned stage; scroll cuts from one project to the next -->
+  <section class="sec works" id="works" aria-labelledby="works-h">
+    <div class="stage">
+      <div class="stage-head">
+        <p class="tag" data-i18n="t2">02 — Trabalhos selecionados</p>
+        <h2 id="works-h" class="sr" data-i18n="h2b">Trabalhos selecionados</h2>
+        <p class="count" aria-hidden="true"><b>01</b> / 04</p>
+      </div>
+
+      <article class="work" data-i="0">
+        <div class="frame"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <video muted loop playsinline preload="none" poster="media/mercedes.jpg" aria-label="Navegação pela landing page da Mercedes-Benz" data-i18n-aria="vm"><source src="media/mercedes-m.mp4" type="video/mp4" media="(max-width: 900px)"><source src="media/mercedes.mp4" type="video/mp4"></video></div>
+        <div class="info">
+          <h3><span class="lw" style="--src:url(media/logos/mercedes.svg)"><img loading="lazy" class="logo sq" src="media/logos/mercedes.svg" width="894" height="894" alt="Mercedes-Benz"></span><em data-i18n="em1">70 anos no Grande ABC</em></h3>
+          <dl><dt data-i18n="dc">Cliente</dt><dd>Mercedes-Benz</dd><dt data-i18n="dk">Categoria</dt><dd>Landing page</dd><dt data-i18n="dr">Função</dt><dd data-i18n="role">Design visual: direção de arte, layout, tipografia, UI</dd><dt>Status</dt><dd data-i18n="pb">Publicada</dd></dl>
+          <p data-i18n="p1">Uma página editorial sobre sete décadas da fábrica de São Bernardo do Campo — história, formação e engenharia contadas com grandes numerais e narrativa em linha do tempo.</p>
+          <a class="more" href="https://www.dgabc.com.br/pubeditorial/mercedes" target="_blank" rel="noopener" data-i18n="live">Ver a página no ar ↗</a>
+        </div>
+      </article>
+
+      <article class="work" data-i="1">
+        <div class="frame"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <video muted loop playsinline preload="none" poster="media/saocaetano.jpg" aria-label="Navegação pela landing page de São Caetano do Sul" data-i18n-aria="vs"><source src="media/saocaetano-m.mp4" type="video/mp4" media="(max-width: 900px)"><source src="media/saocaetano.mp4" type="video/mp4"></video></div>
+        <div class="info">
+          <h3><img loading="lazy" class="logo tall day" src="media/logos/saocaetano.svg" width="2116" height="1408" alt="Prefeitura de São Caetano do Sul"><img loading="lazy" class="logo tall night" src="media/logos/saocaetano-night.svg" width="2116" height="1408" alt=""><em data-i18n="em2">A receita da cidade mais segura</em></h3>
+          <dl><dt data-i18n="dc">Cliente</dt><dd>Prefeitura de São Caetano do Sul</dd><dt data-i18n="dk">Categoria</dt><dd>Landing page</dd><dt data-i18n="dr">Função</dt><dd data-i18n="role">Design visual: direção de arte, layout, tipografia, UI</dd><dt>Status</dt><dd data-i18n="pb">Publicada</dd></dl>
+          <p data-i18n="p2">Comunicação institucional com clareza: o modelo integrado de segurança da cidade organizado em blocos de dados, gráficos e uma leitura acessível.</p>
+          <a class="more" href="https://www.dgabc.com.br/pubeditorial/saocaetano" target="_blank" rel="noopener" data-i18n="live">Ver a página no ar ↗</a>
+        </div>
+      </article>
+
+      <article class="work" data-i="2">
+        <div class="frame"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <video muted loop playsinline preload="none" poster="media/braskem.jpg" aria-label="Navegação pela landing page da Braskem" data-i18n-aria="vb"><source src="media/braskem-m.mp4" type="video/mp4" media="(max-width: 900px)"><source src="media/braskem.mp4" type="video/mp4"></video></div>
+        <div class="info">
+          <h3><span class="lw" style="--src:url(media/logos/braskem.svg)"><img loading="lazy" class="logo" src="media/logos/braskem.svg" width="1464" height="440" alt="Braskem"></span><em data-i18n="em3">Flare: tecnologia a serviço da segurança industrial</em></h3>
+          <dl><dt data-i18n="dc">Cliente</dt><dd>Braskem</dd><dt data-i18n="dk">Categoria</dt><dd>Landing page</dd><dt data-i18n="dr">Função</dt><dd data-i18n="role">Design visual: direção de arte, layout, tipografia, UI</dd><dt>Status</dt><dd data-i18n="up">Não publicada</dd></dl>
+          <p data-i18n="p3">Um tema técnico tornado acessível: como funcionam os sistemas de flare das unidades da Braskem, com fichas técnicas, diagramas e perguntas frequentes num sistema alinhado à marca.</p>
+          <span class="more off" data-i18n="prev">Não publicada — apenas prévia</span>
+        </div>
+      </article>
+
+      <article class="work" data-i="3">
+        <div class="frame"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <video muted loop playsinline preload="none" poster="media/cora.jpg" aria-label="Navegação pela landing page da Cora" data-i18n-aria="vc"><source src="media/cora-m.mp4" type="video/mp4" media="(max-width: 900px)"><source src="media/cora.mp4" type="video/mp4"></video></div>
+        <div class="info">
+          <h3><span class="lw" style="--src:url(media/logos/cora.svg)"><img loading="lazy" class="logo" src="media/logos/cora.svg" width="2403" height="602" alt="Cora"></span><em data-i18n="em4">A coragem que movimenta o Grande ABC</em></h3>
+          <dl><dt data-i18n="dc">Cliente</dt><dd>Cora</dd><dt data-i18n="dk">Categoria</dt><dd>Landing page</dd><dt data-i18n="dr">Função</dt><dd data-i18n="role">Design visual: direção de arte, layout, tipografia, UI</dd><dt>Status</dt><dd data-i18n="up">Não publicada</dd></dl>
+          <p data-i18n="p4">Storytelling visual para empreendedores: a linguagem da marca Cora traduzida em uma página de histórias, números e serviços.</p>
+          <span class="more off" data-i18n="prev">Não publicada — apenas prévia</span>
+        </div>
+      </article>
+
+      <div class="clips" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <button class="pp" type="button" aria-pressed="false">Pausar vídeo</button>
+    </div>
+  </section>
+
+  <!-- 03 SERVICES -->
+  <section class="sec services" id="services" aria-labelledby="services-h">
+    <div class="head">
+      <p class="tag" data-i18n="t3">03 — Serviços</p>
+      <h2 id="services-h" class="reveal" data-i18n="h2c"><span>O que eu desenho</span> <span>para a web.</span></h2>
+    </div>
+    <div class="svc">
+      <details><summary data-i18n="sv01"><i>01</i>Web design criativo</summary><p data-i18n="sp01">Sites com direção de arte própria: conceito, grid, tipografia e cor criados para a marca, não adaptados de um template.</p></details>
+      <details><summary data-i18n="sv02"><i>02</i>Experiências interativas</summary><p data-i18n="sp02">Páginas que respondem ao visitante — cursor, scroll e toque pensados como parte da história.</p></details>
+      <details><summary data-i18n="sv03"><i>03</i>Design UI / UX</summary><p data-i18n="sp03">Hierarquia e caminhos de leitura claros, componentes e estados, desenhados separadamente para desktop e mobile.</p></details>
+      <details><summary data-i18n="sv04"><i>04</i>Landing pages</summary><p data-i18n="sp04">Páginas de campanha e editoriais que explicam bem um assunto — da segurança industrial aos dados de uma cidade.</p></details>
+      <details><summary data-i18n="sv05"><i>05</i>Sites guiados por motion</summary><p data-i18n="sp05">Timing, easing e transições planejados como uma peça de motion, para que o movimento guie em vez de decorar.</p></details>
+      <details><summary data-i18n="sv06"><i>06</i>Desenvolvimento criativo</summary><p data-i18n="sp06">Protótipos de motion e interação no navegador — WebGL, sequências de scroll e tipografia cinética — para provar uma ideia antes de ir ao ar.</p></details>
+    </div>
+  </section>
+
+  <!-- 04 ABOUT -->
+  <section class="sec about" id="about" aria-labelledby="about-h">
+    <p class="tag" data-i18n="t4">04 — Sobre</p>
+    <img class="portrait" src="media/about.jpg" alt="Retrato do designer por trás da Santorinni" data-i18n-alt="alt" width="715" height="669" loading="lazy">
+    <div class="bio">
+      <h2 id="about-h" class="reveal" data-i18n="h2d"><span>Web designer criativo</span> <span>&amp; motion designer.</span></h2>
+      <p class="big" data-i18n="big">Venho do motion — storytelling visual, motion graphics, edição de vídeo e produção criativa. Desenho para a web do mesmo jeito: uma página é uma sequência, um scroll é um corte, uma interação é um keyframe.</p>
+      <ul class="pillars">
+        <li data-i18n="pi1"><b>Timing</b>O que aparece primeiro, o que espera, o que prende o olhar.</li>
+        <li data-i18n="pi2"><b>Hierarquia</b>Uma ideia por tela, construída com tipografia e espaço.</li>
+        <li data-i18n="pi3"><b>Movimento</b>Movimento que explica, nunca só decora.</li>
+      </ul>
+      <a class="more" href="../" data-i18n="mw">Ver meu trabalho de motion ↗</a>
+    </div>
+  </section>
+
+  <!-- 05 CONTACT -->
+  <section class="sec contact" id="contact" aria-labelledby="contact-h">
+    <p class="tag" data-i18n="t5">05 — Contato</p>
+    <h2 id="contact-h" class="reveal" data-i18n="h2e"><span>Vamos fazer</span> <span class="o">algo diferente.</span></h2>
+    <div class="reach">
+      <a class="mail" href="mailto:contact@santorinni.net">contact@santorinni.net</a>
+      <button class="copy" type="button">Copiar e-mail</button>
+    </div>
+    <ul class="social">
+      <li><a href="https://instagram.com/santorinnifx" target="_blank" rel="noopener">Instagram ↗</a></li>
+      <li><a href="https://www.linkedin.com/in/matheus-lopes-alves-dos-santos/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+      <li><a href="https://wa.me/5511963166428" target="_blank" rel="noopener">WhatsApp ↗</a></li>
+    </ul>
+    <footer class="end"><span>© 2026 Santorinni®</span><span data-i18n="ft">Web design — Interação — Motion</span><a href="#main" data-i18n="top">Voltar ao topo ↑</a></footer>
+  </section>
+</main>
+
+<script src="ui.js"></script>
+<script type="module" src="sculpture.js"></script>
+</body>
+</html>
