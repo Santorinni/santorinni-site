@@ -694,7 +694,7 @@ button{font-family:inherit}
 </div>
 </header>
 
-<section id="showreel" class="pad" style="padding:140px 64px 0">
+<section id="showreel" class="pad" hidden style="padding:140px 64px 0">
 <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:32px"><h2 class="reveal" style="margin:0;font-size:14px;letter-spacing:.28em;text-transform:uppercase;font-weight:400;color:#A1A1AA">Showreel</h2><span style="font-size:14px;color:#71717A">2026</span></div>
 <div class="reveal-video" style="position:relative;aspect-ratio:16/9;max-width:1312px;margin:0 auto;background:#24133D;border:1px solid #3B2563;display:flex;align-items:center;justify-content:center;overflow:hidden">
 <div style="position:absolute;left:32px;bottom:28px;font-size:13px;color:#A1A1AA;letter-spacing:.08em">{{t.reelSoon}}</div>
@@ -926,7 +926,7 @@ dictionaries() {
   return {
     'en': {
       langLabel: 'Language', homeLabel: 'Santorinni — back to top',
-      nav: ['Showreel', 'Work', 'About', 'Services', 'Contact'],
+      nav: ['Work', 'About', 'Services', 'Contact'],
       work: "Let's Work Together", explore: 'Explore My Work',
       heroRole: 'Motion Designer & Video Editor',
       heroTag: 'Bringing ideas to life through motion and storytelling.',
@@ -951,7 +951,7 @@ dictionaries() {
     },
     'pt-BR': {
       langLabel: 'Idioma', homeLabel: 'Santorinni — voltar ao topo',
-      nav: ['Showreel', 'Trabalhos', 'Sobre', 'Serviços', 'Contato'],
+      nav: ['Trabalhos', 'Sobre', 'Serviços', 'Contato'],
       work: 'Vamos Trabalhar Juntos', explore: 'Ver Meus Trabalhos',
       heroRole: 'Motion Designer e Editor de Vídeo',
       heroTag: 'Dando vida às ideias por meio do movimento e da narrativa.',
@@ -1092,7 +1092,7 @@ renderVals() {
   const code = this.state.lang;
   const d = this.dictionaries()[code] || this.dictionaries()['en'];
 
-  const hrefs = ['#showreel', '#work', '#about', '#services', '#contact'];
+  const hrefs = ['#work', '#about', '#services', '#contact'];
 
   const projects = [
     {
