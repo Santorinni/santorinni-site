@@ -2,11 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/png" href="./assets/images/favicon.png">
 <title>Santorinni — Motion Designer & Video Editor</title>
 <script src="./vendor/react.js"></script>
 <script src="./vendor/react-dom.js"></script>
 <script src="./support.js"></script>
+<link rel="stylesheet" href="./assets/work-showcase.css">
 </head>
 <body>
 <x-dc>
@@ -721,96 +723,21 @@ button{font-family:inherit}
   </div>
 
   
-<div class="work">
-
-  <!-- HORIZONTAL VIDEOS -->
-  <div class="work-column">
-
-    <sc-for list="{{horizontalWorks}}" as="p" hint-placeholder-count="4">
-
-      <button type="button"
-        class="work-card {{p.cls}}"
-        onClick="{{p.open}}"
-        aria-label="{{p.title}}">
-
-        <div class="tile {{p.ar}}">
-          <video
-            class="work-video"
-            muted
-            loop
-            playsinline
-            preload="none"
-            data-work-video
-            data-src="{{p.src}}">
-          </video>
-        </div>
-
-        <div style="display:flex;justify-content:space-between;gap:16px;margin-top:16px">
-          <span class="ttl" style="font-size:22px">{{p.title}}</span>
-          <span class="work-cat" style="color:#A1A1AA;font-size:14px;text-align:right">{{p.cat}}</span>
-        </div>
-
-<p style="margin:0;color:#71717A;font-size:15px;white-space:pre-line;line-height:1.4">          {{p.desc}}
-        </p>
-
-      </button>
-
- 
-    </sc-for>
-
-  <a
-  href="https://drive.google.com/drive/u/0/folders/1SEp49GRXFxKu6gSdgnfb8rL5Io2us_yF"
-  target="_blank"
-  rel="noopener noreferrer"
-  class="drive-card reveal"
->
-<span class="drive-shimmer" aria-hidden="true"></span>
-  <span>{{t.driveLabel}}</span>
-  <strong>{{t.driveTitle}}</strong>
-  <small>{{t.driveDesc}}</small>
-</a>
-
-  </div>
-
-  <!-- VERTICAL VIDEOS -->
-
-
-  <!-- VERTICAL VIDEOS -->
-  <div class="work-column">
-
-    <sc-for list="{{verticalWorks}}" as="p" hint-placeholder-count="4">
-
-      <button type="button"
-        class="work-card {{p.cls}}"
-        onClick="{{p.open}}"
-        aria-label="{{p.title}}">
-
-        <div class="tile {{p.ar}}">
-          <video
-            class="work-video"
-            muted
-            loop
-            playsinline
-            preload="none"
-            data-work-video
-            data-src="{{p.src}}">
-          </video>
-        </div>
-
-        <div style="display:flex;justify-content:space-between;gap:16px;margin-top:16px">
-          <span class="ttl" style="font-size:22px">{{p.title}}</span>
-          <span class="work-cat" style="color:#A1A1AA;font-size:14px;text-align:right">{{p.cat}}</span>
-        </div>
-
-<p style="margin:0;color:#71717A;font-size:15px;white-space:pre-line;line-height:1.4">{{p.desc}}</p>
-      </button>
-
-    </sc-for>
-
-  </div>
-
+<div class="work-showcase">
+ <div class="showcase-heading"><h3>{{reelsTitle}}</h3><span>9:16 / {{reelsLabel}}</span></div>
+ <div class="reel-stage" role="region" aria-label="{{reelGalleryLabel}}" onPointerDown="{{startReelSwipe}}" onPointerUp="{{endReelSwipe}}" onPointerCancel="{{cancelReelSwipe}}" onKeyDown="{{reelKeyDown}}"><div class="reel-rail"><sc-for list="{{verticalWorks}}" as="p"><button type="button" class="reel-card {{p.position}}" onClick="{{p.openReel}}" aria-label="{{p.title}}" aria-hidden="{{p.offstage}}" tabindex="{{p.tabIndex}}"><video class="work-video" muted loop playsinline preload="none" poster="{{p.poster}}" data-work-video data-src="{{p.previewSrc}}"></video><span class="work-overlay"><span class="work-play" aria-hidden="true">▶</span><span class="work-name">{{p.title}}</span><span class="work-category">{{p.cat}}</span></span></button></sc-for></div></div>
+ <div class="reel-controls" aria-label="{{reelGalleryLabel}}"><button type="button" class="reel-arrow" onClick="{{previousReel}}" disabled="{{reelAtStart}}" aria-label="{{previousLabel}}">‹</button><div class="reel-dots"><sc-for list="{{verticalWorks}}" as="p"><button type="button" class="reel-dot {{p.activeClass}}" onClick="{{p.selectReel}}" aria-label="{{p.title}}" aria-pressed="{{p.isActive}}"><span></span></button></sc-for></div><button type="button" class="reel-arrow" onClick="{{nextReel}}" disabled="{{reelAtEnd}}" aria-label="{{nextLabel}}">›</button></div>
+ <div class="showcase-heading cinema-heading"><h3>{{filmsTitle}}</h3><span>16:9 / MOTION GRAPHICS</span></div>
+ <div class="cinema-stage {{tunnelMotionClass}}" onPointerMove="{{moveTunnel}}" onPointerLeave="{{resetTunnel}}">
+  <div class="tunnel-wall tunnel-left" aria-hidden="true"><sc-for list="{{tunnelRows}}" as="row"><div class="tunnel-row"><div class="tunnel-track"><span class="tunnel-group"><sc-for list="{{row.frames}}" as="p"><img src="{{p.poster}}" alt="" loading="lazy"></sc-for></span><span class="tunnel-group"><sc-for list="{{row.frames}}" as="p"><img src="{{p.poster}}" alt="" loading="lazy"></sc-for></span></div></div></sc-for></div>
+  <div class="tunnel-wall tunnel-right" aria-hidden="true"><sc-for list="{{tunnelRows}}" as="row"><div class="tunnel-row"><div class="tunnel-track"><span class="tunnel-group"><sc-for list="{{row.frames}}" as="p"><img src="{{p.poster}}" alt="" loading="lazy"></sc-for></span><span class="tunnel-group"><sc-for list="{{row.frames}}" as="p"><img src="{{p.poster}}" alt="" loading="lazy"></sc-for></span></div></div></sc-for></div>
+  <div class="cinema-focus"><button type="button" class="film-card" onClick="{{activeFilm.open}}" aria-label="{{activeFilm.title}}"><video class="work-video" muted loop playsinline preload="none" poster="{{activeFilm.poster}}" data-work-video data-src="{{activeFilm.src}}"></video><span class="work-overlay"><span class="work-play" aria-hidden="true">▶</span><span class="work-name">{{activeFilm.title}}</span><span class="work-category">{{activeFilm.cat}}</span></span></button></div>
+  <div class="cinema-controls"><button type="button" onClick="{{previousFilm}}" aria-label="{{previousLabel}}">‹</button><span class="film-count" aria-live="polite">{{filmCount}}</span><button type="button" onClick="{{nextFilm}}" aria-label="{{nextLabel}}">›</button></div>
+ </div>
+ <div class="film-index" aria-label="{{filmsTitle}}"><sc-for list="{{horizontalWorks}}" as="p"><button type="button" class="film-tab {{p.activeClass}}" onClick="{{p.select}}" aria-pressed="{{p.isActive}}"><span>{{p.number}}</span>{{p.title}}</button></sc-for></div>
+ <div class="work-bottom"><span>{{workHint}}</span><button type="button" class="preview-toggle" onClick="{{togglePreviews}}" aria-pressed="{{previewsPaused}}">{{previewLabel}}</button></div>
+ <a href="https://drive.google.com/drive/u/0/folders/1SEp49GRXFxKu6gSdgnfb8rL5Io2us_yF" target="_blank" rel="noopener noreferrer" class="drive-card work-portfolio"><span class="drive-shimmer" aria-hidden="true"></span><span>{{t.driveLabel}}</span><strong>{{t.driveTitle}}</strong><small>{{t.driveDesc}}</small></a>
 </div>
-
 
   <!-- PROJECT MODAL -->
 
@@ -912,7 +839,10 @@ class Component extends DCLogic {
 state = {
   lang: 'en',
   open: false,
-  selectedWork: null
+  selectedWork: null,
+  filmIndex: 0,
+  reelIndex: 2,
+  previewsPaused: false
 };
 // To add a language: add an entry here + a matching dictionary in dictionaries().
 languages() {
@@ -996,6 +926,8 @@ componentDidMount() {
 }
 
 componentWillUnmount() {
+  this.filmTransitionToken = (this.filmTransitionToken || 0) + 1;
+  if (this.filmAnimation) this.filmAnimation.cancel();
   window.removeEventListener('keydown', this.handleWorkEscape);
 
   if (this.workObserver) {
@@ -1005,6 +937,35 @@ componentWillUnmount() {
 
 componentDidUpdate() {
   this.setupWorkVideos();
+  if (this.filmEntrance) {
+    const direction = this.filmEntrance;
+    this.filmEntrance = 0;
+    const card = document.querySelector('.film-card');
+    if (card && card.animate) this.filmAnimation = card.animate([
+      { opacity: 0, transform: 'translateX(' + direction * 30 + 'px) scale(.96)', filter: 'blur(5px)' },
+      { opacity: 1, transform: 'translateX(0) scale(1)', filter: 'blur(0)' }
+    ], { duration: 440, easing: 'cubic-bezier(.16,1,.3,1)' });
+  }
+}
+
+async selectFilm(index, direction = 1) {
+  const token = this.filmTransitionToken = (this.filmTransitionToken || 0) + 1;
+  this.pendingFilmIndex = index;
+  if (this.filmAnimation) this.filmAnimation.cancel();
+  const card = document.querySelector('.film-card');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (card && card.animate && !reduced) {
+    this.filmAnimation = card.animate([
+      { opacity: 1, transform: 'translateX(0) scale(1)', filter: 'blur(0)' },
+      { opacity: 0, transform: 'translateX(' + direction * -24 + 'px) scale(.97)', filter: 'blur(4px)' }
+    ], { duration: 160, easing: 'ease-in', fill: 'forwards' });
+    try { await this.filmAnimation.finished; } catch (error) { return; }
+    if (token !== this.filmTransitionToken) return;
+    this.filmAnimation.cancel();
+    this.filmEntrance = direction;
+  }
+  this.pendingFilmIndex = null;
+  this.setState({ filmIndex: index });
 }
 
 setLang(code, persist) {
@@ -1024,7 +985,8 @@ setupWorkVideos() {
     document.querySelectorAll('[data-work-video]').forEach(video => {
       video.src = video.dataset.src;
       video.load();
-      video.play().catch(() => {});
+      if (!this.state.previewsPaused && !this.state.selectedWork && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) video.play().catch(() => {});
+        else video.pause();
     });
     return;
   }
@@ -1033,13 +995,14 @@ setupWorkVideos() {
     entries.forEach(entry => {
       const video = entry.target;
 
-      if (entry.isIntersecting) {
-        if (!video.src) {
+      if (entry.isIntersecting && !video.closest('.reel-card[aria-hidden="true"]')) {
+        if (video.getAttribute('src') !== video.dataset.src) {
           video.src = video.dataset.src;
           video.load();
         }
 
-        video.play().catch(() => {});
+        if (!this.state.previewsPaused && !this.state.selectedWork && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) video.play().catch(() => {});
+        else video.pause();
       } else {
         video.pause();
       }
@@ -1128,6 +1091,13 @@ renderVals() {
       cls: 'w4'
     },
     {
+      file: 'porsche-review.mp4',
+      title: code === 'pt-BR' ? 'Review de Carro' : 'Car Review',
+      cat: code === 'pt-BR' ? 'Edição de Vídeo' : 'Video Editing',
+      orientation: 'vertical',
+      cls: 'porsche'
+    },
+    {
       file: 'motion-3.mp4',
       title: 'PodCast - Papo em Dia',      
       cat: 'Motion Graphics',
@@ -1181,6 +1151,8 @@ const works = projects.map((p) => {
   const project = {
     ...p,
     desc: p.desc || '',
+    previewSrc: './assets/videos/' + (p.file === 'porsche-review.mp4' ? 'porsche-review-preview.mp4' : p.file),
+    poster: './assets/images/work/' + p.file.replace('.mp4', '.jpg'),
     src: './assets/videos/' + p.file
   };
 
@@ -1190,16 +1162,75 @@ const works = projects.map((p) => {
   };
 });
 
-const horizontalWorks = works.filter(
-  p => p.orientation === 'horizontal'
-);
+const horizontalWorks = works.filter(p => p.orientation === 'horizontal').map((p, i) => ({
+ ...p, number: String(i + 1).padStart(2, '0'), isActive: i === this.state.filmIndex,
+ activeClass: i === this.state.filmIndex ? 'is-active' : '', select: () => this.selectFilm(i, i < this.state.filmIndex ? -1 : 1)
+}));
 
-const verticalWorks = works.filter(
-  p => p.orientation === 'vertical'
-);
+const verticalWorks = works.filter(p => p.orientation === 'vertical').map((p, i) => {
+  const distance = i - this.state.reelIndex;
+  return { ...p, position: 'reel-slot-' + (distance < 0 ? 'm' + -distance : 'p' + distance),
+    offstage: Math.abs(distance) > 2, tabIndex: Math.abs(distance) > 2 ? -1 : 0,
+    isActive: distance === 0, activeClass: distance === 0 ? 'is-active' : '',
+    selectReel: () => this.setState({ reelIndex: i }),
+    openReel: () => { if (Date.now() > (this.reelSuppressClickUntil || 0)) p.open(); }
+  };
+});
+const moveReel = direction => this.setState({ reelIndex: Math.max(0, Math.min(verticalWorks.length - 1, this.state.reelIndex + direction)) });
 
   return {
     t: d,
+    reelGalleryLabel: code === 'pt-BR' ? 'Galeria de vídeos verticais' : 'Vertical video gallery',
+    reelAtStart: this.state.reelIndex === 0,
+    reelAtEnd: this.state.reelIndex === verticalWorks.length - 1,
+    previousReel: () => moveReel(-1),
+    nextReel: () => moveReel(1),
+    startReelSwipe: event => {
+      if (event.isPrimary === false || event.button > 0) return;
+      this.reelSwipeStart = { x: event.clientX, y: event.clientY };
+    },
+    endReelSwipe: event => {
+      const start = this.reelSwipeStart;
+      this.reelSwipeStart = null;
+      if (!start) return;
+      const dx = event.clientX - start.x, dy = event.clientY - start.y;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+        this.reelSuppressClickUntil = Date.now() + 400;
+        moveReel(dx < 0 ? 1 : -1);
+      }
+    },
+    cancelReelSwipe: () => { this.reelSwipeStart = null; },
+    reelKeyDown: event => {
+      if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+        event.preventDefault(); moveReel(event.key === 'ArrowRight' ? 1 : -1);
+      }
+    },
+    moveTunnel: (event) => {
+      if (window.matchMedia('(prefers-reduced-motion: reduce), (pointer: coarse)').matches || this.state.previewsPaused) return;
+      const stage = event.currentTarget;
+      const bounds = stage.getBoundingClientRect();
+      stage.style.setProperty('--tunnel-x', ((event.clientX - bounds.left) / bounds.width - .5) * 18 + 'px');
+      stage.style.setProperty('--tunnel-y', ((event.clientY - bounds.top) / bounds.height - .5) * 12 + 'px');
+    },
+    resetTunnel: (event) => {
+      event.currentTarget.style.setProperty('--tunnel-x', '0px');
+      event.currentTarget.style.setProperty('--tunnel-y', '0px');
+    },
+    activeFilm: horizontalWorks[this.state.filmIndex],
+    tunnelRows: [0, 2, 4].map(offset => ({ frames: [...horizontalWorks.slice(offset), ...horizontalWorks.slice(0, offset)] })),
+    tunnelMotionClass: this.state.previewsPaused || this.state.selectedWork ? 'is-paused' : '',
+    filmCount: String(this.state.filmIndex + 1).padStart(2, '0') + ' / ' + String(horizontalWorks.length).padStart(2, '0'),
+    previousFilm: () => this.selectFilm(((this.pendingFilmIndex ?? this.state.filmIndex) + horizontalWorks.length - 1) % horizontalWorks.length, -1),
+    nextFilm: () => this.selectFilm(((this.pendingFilmIndex ?? this.state.filmIndex) + 1) % horizontalWorks.length, 1),
+    previousLabel: code === 'pt-BR' ? 'Projeto anterior' : 'Previous project',
+    nextLabel: code === 'pt-BR' ? 'Próximo projeto' : 'Next project',
+    reelsTitle: code === 'pt-BR' ? 'No ritmo do feed.' : 'Made for the feed.',
+    reelsLabel: code === 'pt-BR' ? 'EDIÇÃO & EVENTOS' : 'EDITS & EVENTS',
+    filmsTitle: code === 'pt-BR' ? 'Motion em tela cheia.' : 'Motion, in full frame.',
+    workHint: code === 'pt-BR' ? 'Escolha um projeto para assistir com som.' : 'Choose a project to watch with sound.',
+    previewsPaused: this.state.previewsPaused,
+    togglePreviews: () => this.setState({ previewsPaused: !this.state.previewsPaused }),
+    previewLabel: code === 'pt-BR' ? (this.state.previewsPaused ? 'Reproduzir prévias' : 'Pausar prévias') : (this.state.previewsPaused ? 'Play previews' : 'Pause previews'),
 
     open: this.state.open,
 
