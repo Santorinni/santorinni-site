@@ -7,7 +7,6 @@
     n1:'<i>01</i>Clients', n2:'<i>02</i>Works', n3:'<i>03</i>Services', n4:'<i>04</i>About', n5:'<i>05</i>Contact',
     h1a:'<span class="w">The</span> <span class="w">web</span> <span class="w">is</span>',
     h1b:'<span class="w">a</span> <span class="w o">creative</span>', h1c:'<span class="w">space.</span>',
-    lede:'Landing pages and websites designed by a motion designer — built to be read, felt and remembered.',
     cta1:'See selected work', cta2:'Start a project',
     m1:'01 Clients', m2:'02 Works', m3:'03 Services', m4:'04 About', m5:'05 Contact',
     t1:'01 — Selected clients', h2a:'<span>Brands behind the</span> <span>landing pages I designed.</span>',
@@ -62,9 +61,9 @@
   }
   langBtn.addEventListener('click', () => { lang = lang === 'en' ? 'pt' : 'en'; localStorage.setItem('lang', lang); applyLang(); });
   if (lang === 'en') applyLang();
-  requestAnimationFrame(() => requestAnimationFrame(() => root.classList.add('ready')));
-  // if the 3D never draws (blocked CDN, no WebGL) the still gradient takes its place
-  setTimeout(() => window.__gl || root.classList.add('no-gl'), 5000);
+  // headline enters once the loader hands over (dots.js), or after 7s if that script never runs
+  const ready = () => root.classList.add('ready', 'loaded');
+  addEventListener('loaded', () => setTimeout(ready, 900), { once: true }); setTimeout(ready, 7000);
 
   // mobile menu
   const btn = document.querySelector('.burger'), menu = document.getElementById('menu');
@@ -72,18 +71,6 @@
   btn.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
   menu.addEventListener('click', e => e.target.closest('a') && setMenu(false));
   addEventListener('keydown', e => e.key === 'Escape' && setMenu(false));
-
-  // playhead + timecode follow the whole page scroll (the page is the sequence)
-  const head = document.querySelector('.playhead'), tc = document.querySelector('.tc');
-  const pad = n => String(n).padStart(2, '0');
-  const tick = () => {
-    const max = document.documentElement.scrollHeight - innerHeight;
-    const p = max > 0 ? Math.min(1, scrollY / max) : 0;
-    head.style.left = p * 100 + '%';
-    const f = Math.round(p * 60 * 24); // the page = a 60s cut at 24fps
-    tc.textContent = `00:00:${pad(Math.floor(f / 24))}:${pad(f % 24)}`;
-  };
-  addEventListener('scroll', tick, { passive: true }); tick();
 
   // headline words widen on hover, but only as far as their line still fits (no reflow/jump)
   const lineFits = (w, v) => {
@@ -110,7 +97,7 @@
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
   // header turns paper-coloured over the burgundy bands
-  const bar = document.querySelector('.bar'), dark = [...document.querySelectorAll('.services,.contact')];
+  const bar = document.querySelector('.bar'), dark = [...document.querySelectorAll('.hero,.services,.contact')];
   const barTone = () => bar.classList.toggle('inv', dark.some(s => { const r = s.getBoundingClientRect(); return r.top < 40 && r.bottom > 40; }));
   addEventListener('scroll', barTone, { passive: true }); barTone();
 

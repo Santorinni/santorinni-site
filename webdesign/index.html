@@ -12,20 +12,18 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F1ECE3">
+<meta name="theme-color" content="#F3F3EF">
 <link rel="icon" type="image/png" href="/webdesign/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..900&family=Geist+Mono:wght@400..800&display=swap" rel="stylesheet">
 <script>document.documentElement.lang=localStorage.getItem('lang')==='en'?'en':'pt-BR';
 /* theme before paint: saved choice, else the system's */
 document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');</script>
 <link rel="stylesheet" href="/webdesign/style.css">
-<script type="importmap">
-{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
-</script>
 </head>
 <body>
+<div class="loader" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48"/><circle class="arc" cx="50" cy="50" r="48" pathLength="1"/></svg><span class="pct">0</span></div>
 <a class="skip" href="#main" data-i18n="skip">Pular para o conteúdo</a>
 
 <header class="bar">
@@ -46,7 +44,6 @@ document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedi
 <main id="main">
   <section class="hero" aria-labelledby="h1">
     <canvas class="gl" aria-hidden="true"></canvas>
-    <div class="fallback" aria-hidden="true"></div>
 
     <h1 id="h1">
       <span class="ln"><span data-i18n="h1a"><span class="w">A</span> <span class="w">web</span> <span class="w">é</span></span></span>
@@ -55,27 +52,12 @@ document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedi
     </h1>
 
     <div class="foot">
-      <p class="lede" data-i18n="lede">Landing pages e sites desenhados por um motion designer — feitos para serem lidos, sentidos e lembrados.</p>
       <div class="cta">
         <a class="btn solid" href="#works" data-i18n="cta1">Ver trabalhos</a>
         <a class="btn line" href="mailto:contact@santorinni.net" data-i18n="cta2">Iniciar um projeto</a>
       </div>
     </div>
 
-    <!-- The timeline: the page as a sequence of chapters; the playhead follows the scroll -->
-    <div class="ruler" aria-hidden="true">
-      <span class="tc">00:00:00:00</span>
-      <div class="track">
-        <span class="ticks"></span>
-        <span class="mk" style="--x:0%">00 Intro</span>
-        <span class="mk" style="--x:20%" data-i18n="m1">01 Clientes</span>
-        <span class="mk" style="--x:40%" data-i18n="m2">02 Trabalhos</span>
-        <span class="mk" style="--x:60%" data-i18n="m3">03 Serviços</span>
-        <span class="mk" style="--x:80%" data-i18n="m4">04 Sobre</span>
-        <span class="mk end" style="--x:100%" data-i18n="m5">05 Contato</span>
-        <span class="playhead"></span>
-      </div>
-    </div>
   </section>
 
   <!-- 01 CLIENTS -->
@@ -200,6 +182,6 @@ document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedi
 </main>
 
 <script src="/webdesign/ui.js"></script>
-<script type="module" src="/webdesign/sculpture.js"></script>
+<script src="/webdesign/dots.js" defer></script>
 </body>
 </html>
