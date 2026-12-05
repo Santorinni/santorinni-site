@@ -796,7 +796,14 @@ button{font-family:inherit}
 
 
 
-<section id="about" class="pad" style="padding:200px 64px 0">
+<div class="pad wd-strip">
+ <a class="wd-link" href="./webdesign/">
+  <span class="wd-code" aria-hidden="true"><span class="wd-type"><span class="wd-tag">&lt;<b>a</b> <i>href</i>=<em>"/webdesign"</em>&gt;</span><span>Web Design</span><span class="wd-tag">&lt;/<b>a</b>&gt;</span></span></span>
+  <span class="wd-label">{{t.sites}} <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h14M10 3l6 6-6 6"></path></svg></span>
+ </a>
+</div>
+
+<section id="about" class="pad" style="padding:120px 64px 0">
   <div class="two" style="display:grid;grid-template-columns:1fr 2fr;gap:64px">
 
     <div class="reveal-left">
@@ -870,7 +877,7 @@ dictionaries() {
     'en': {
       langLabel: 'Language', homeLabel: 'Santorinni — back to top',
       nav: ['Work', 'About', 'Services', 'Contact'],
-      work: "Let's Work Together", explore: 'Explore My Work',
+      work: "Let's Work Together", explore: 'Explore My Work', sites: 'See My Websites',
       heroRole: 'Motion Designer & Video Editor',
       heroTag: 'Bringing ideas to life through motion and storytelling.',
       slogan: 'CREATIVITY. PRECISION. MOTION.',
@@ -895,7 +902,7 @@ dictionaries() {
     'pt-BR': {
       langLabel: 'Idioma', homeLabel: 'Santorinni — voltar ao topo',
       nav: ['Trabalhos', 'Sobre', 'Serviços', 'Contato'],
-      work: 'Vamos Trabalhar Juntos', explore: 'Ver Meus Trabalhos',
+      work: 'Vamos Trabalhar Juntos', explore: 'Ver Meus Trabalhos', sites: 'Ver Meus Sites',
       heroRole: 'Motion Designer e Editor de Vídeo',
       heroTag: 'Dando vida às ideias',
       slogan: 'CRIATIVIDADE. PRECISÃO. MOVIMENTO.',
@@ -1104,7 +1111,7 @@ setupGalleryEntrances() {
 }
 
 setupWorkReveal() {
-const cards = document.querySelectorAll('.work-card, .reveal, .reveal-video, .reveal-left, .reveal-right, .service-reveal, .tool-reveal, .contact-reveal');
+const cards = document.querySelectorAll('.wd-link, .work-card, .reveal, .reveal-video, .reveal-left, .reveal-right, .service-reveal, .tool-reveal, .contact-reveal');
 
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
