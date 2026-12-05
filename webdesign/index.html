@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Santorinni® — Web Design</title>
-<meta name="description" content="Santorinni — web design criativo, interação e sites guiados por motion.">
+<meta name="description" content="Santorinni — web design criativo, interação e sites guiados por motion">
 <meta property="og:title" content="Santorinni® — Web Design">
-<meta property="og:description" content="Experiências digitais construídas com design, motion e tecnologia.">
+<meta property="og:description" content="Experiências digitais construídas com design, motion e tecnologia">
 <meta property="og:image" content="https://santorinni.net/webdesign/share.jpg">
 <meta property="og:url" content="https://santorinni.net/webdesign/">
 <meta property="og:type" content="website">
@@ -16,14 +16,14 @@
 <link rel="icon" type="image/png" href="/webdesign/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..900&family=Geist+Mono:wght@400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <script>document.documentElement.lang=localStorage.getItem('lang')==='en'?'en':'pt-BR';
 /* theme before paint: saved choice, else the system's */
 document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');</script>
 <link rel="stylesheet" href="/webdesign/style.css">
 </head>
 <body>
-<div class="loader" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48"/><circle class="arc" cx="50" cy="50" r="48" pathLength="1"/></svg><span class="pct">0</span></div>
+<div class="intro" aria-hidden="true"><img src="/assets/images/s-icon-animated.svg" alt="" width="722" height="881"><span>Santorinni<sup>®</sup> — web design</span></div>
 <a class="skip" href="#main" data-i18n="skip">Pular para o conteúdo</a>
 
 <header class="bar">
@@ -37,6 +37,7 @@ document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedi
     <a href="#services" data-i18n="n3"><i>03</i>Serviços</a>
     <a href="#about" data-i18n="n4"><i>04</i>Sobre</a>
     <a href="#contact" data-i18n="n5"><i>05</i>Contato</a>
+    <a class="home" href="/" data-i18n="n6"><i>↗</i>Site de motion</a>
   </nav>
   <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
 </header>
@@ -44,11 +45,13 @@ document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedi
 <main id="main">
   <section class="hero" aria-labelledby="h1">
     <canvas class="gl" aria-hidden="true"></canvas>
+    <span class="hud" aria-hidden="true"></span>
+    <p class="who"><b>Santorinni<sup>®</sup></b><span data-i18n="who">Web designer &amp; motion designer</span></p>
 
     <h1 id="h1">
       <span class="ln"><span data-i18n="h1a"><span class="w">A</span> <span class="w">web</span> <span class="w">é</span></span></span>
       <span class="ln"><span data-i18n="h1b"><span class="w">um</span> <span class="w">espaço</span></span></span>
-      <span class="ln"><span data-i18n="h1c"><span class="w o">criativo.</span></span></span>
+      <span class="ln"><span data-i18n="h1c"><span class="w o">criativo</span></span></span>
     </h1>
 
     <div class="foot">
@@ -64,7 +67,7 @@ document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedi
   <section class="sec clients" id="clients" aria-labelledby="clients-h">
     <div class="head">
       <p class="tag" data-i18n="t1">01 — Clientes selecionados</p>
-      <h2 id="clients-h" class="reveal" data-i18n="h2a"><span>Marcas por trás das</span> <span>landing pages que desenhei.</span></h2>
+      <h2 id="clients-h" class="reveal" data-i18n="h2a"><span>Marcas por trás das</span> <span>landing pages que desenhei</span></h2>
     </div>
     <ul class="brands">
       <li><span class="bn">Braskem</span><span class="bs" data-i18n="s1">Indústria petroquímica</span><span class="bt" data-i18n="unp">Landing page · Não publicada</span></li>
@@ -89,7 +92,7 @@ document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedi
         <div class="info">
           <h3><span class="lw" style="--src:url(/webdesign/media/logos/mercedes.svg)"><img loading="lazy" class="logo sq" src="/webdesign/media/logos/mercedes.svg" width="894" height="894" alt="Mercedes-Benz"></span><em data-i18n="em1">70 anos no Grande ABC</em></h3>
           <dl><dt data-i18n="dc">Cliente</dt><dd>Mercedes-Benz</dd><dt data-i18n="dk">Categoria</dt><dd>Landing page</dd><dt data-i18n="dr">Função</dt><dd data-i18n="role">Design visual: direção de arte, layout, tipografia, UI</dd><dt>Status</dt><dd data-i18n="pb">Publicada</dd></dl>
-          <p data-i18n="p1">Uma página editorial sobre sete décadas da fábrica de São Bernardo do Campo — história, formação e engenharia contadas com grandes numerais e narrativa em linha do tempo.</p>
+          <p data-i18n="p1">Uma página editorial sobre sete décadas da fábrica de São Bernardo do Campo — história, formação e engenharia contadas com grandes numerais e narrativa em linha do tempo</p>
           <a class="more" href="https://www.dgabc.com.br/pubeditorial/mercedes" target="_blank" rel="noopener" data-i18n="live">Ver a página no ar ↗</a>
         </div>
       </article>
@@ -100,7 +103,7 @@ document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedi
         <div class="info">
           <h3><img loading="lazy" class="logo tall day" src="/webdesign/media/logos/saocaetano.svg" width="2116" height="1408" alt="Prefeitura de São Caetano do Sul"><img loading="lazy" class="logo tall night" src="/webdesign/media/logos/saocaetano-night.svg" width="2116" height="1408" alt=""><em data-i18n="em2">A receita da cidade mais segura</em></h3>
           <dl><dt data-i18n="dc">Cliente</dt><dd>Prefeitura de São Caetano do Sul</dd><dt data-i18n="dk">Categoria</dt><dd>Landing page</dd><dt data-i18n="dr">Função</dt><dd data-i18n="role">Design visual: direção de arte, layout, tipografia, UI</dd><dt>Status</dt><dd data-i18n="pb">Publicada</dd></dl>
-          <p data-i18n="p2">Comunicação institucional com clareza: o modelo integrado de segurança da cidade organizado em blocos de dados, gráficos e uma leitura acessível.</p>
+          <p data-i18n="p2">Comunicação institucional com clareza: o modelo integrado de segurança da cidade organizado em blocos de dados, gráficos e uma leitura acessível</p>
           <a class="more" href="https://www.dgabc.com.br/pubeditorial/saocaetano" target="_blank" rel="noopener" data-i18n="live">Ver a página no ar ↗</a>
         </div>
       </article>
@@ -111,7 +114,7 @@ document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedi
         <div class="info">
           <h3><span class="lw" style="--src:url(/webdesign/media/logos/braskem.svg)"><img loading="lazy" class="logo" src="/webdesign/media/logos/braskem.svg" width="1464" height="440" alt="Braskem"></span><em data-i18n="em3">Flare: tecnologia a serviço da segurança industrial</em></h3>
           <dl><dt data-i18n="dc">Cliente</dt><dd>Braskem</dd><dt data-i18n="dk">Categoria</dt><dd>Landing page</dd><dt data-i18n="dr">Função</dt><dd data-i18n="role">Design visual: direção de arte, layout, tipografia, UI</dd><dt>Status</dt><dd data-i18n="up">Não publicada</dd></dl>
-          <p data-i18n="p3">Um tema técnico tornado acessível: como funcionam os sistemas de flare das unidades da Braskem, com fichas técnicas, diagramas e perguntas frequentes num sistema alinhado à marca.</p>
+          <p data-i18n="p3">Um tema técnico tornado acessível: como funcionam os sistemas de flare das unidades da Braskem, com fichas técnicas, diagramas e perguntas frequentes num sistema alinhado à marca</p>
           <span class="more off" data-i18n="prev">Não publicada — apenas prévia</span>
         </div>
       </article>
@@ -122,7 +125,7 @@ document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedi
         <div class="info">
           <h3><span class="lw" style="--src:url(/webdesign/media/logos/cora.svg)"><img loading="lazy" class="logo" src="/webdesign/media/logos/cora.svg" width="2403" height="602" alt="Cora"></span><em data-i18n="em4">A coragem que movimenta o Grande ABC</em></h3>
           <dl><dt data-i18n="dc">Cliente</dt><dd>Cora</dd><dt data-i18n="dk">Categoria</dt><dd>Landing page</dd><dt data-i18n="dr">Função</dt><dd data-i18n="role">Design visual: direção de arte, layout, tipografia, UI</dd><dt>Status</dt><dd data-i18n="up">Não publicada</dd></dl>
-          <p data-i18n="p4">Storytelling visual para empreendedores: a linguagem da marca Cora traduzida em uma página de histórias, números e serviços.</p>
+          <p data-i18n="p4">Storytelling visual para empreendedores: a linguagem da marca Cora traduzida em uma página de histórias, números e serviços</p>
           <span class="more off" data-i18n="prev">Não publicada — apenas prévia</span>
         </div>
       </article>
@@ -136,15 +139,15 @@ document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedi
   <section class="sec services" id="services" aria-labelledby="services-h">
     <div class="head">
       <p class="tag" data-i18n="t3">03 — Serviços</p>
-      <h2 id="services-h" class="reveal" data-i18n="h2c"><span>O que eu desenho</span> <span>para a web.</span></h2>
+      <h2 id="services-h" class="reveal" data-i18n="h2c"><span>O que eu desenho</span> <span>para a web</span></h2>
     </div>
     <div class="svc">
-      <details><summary data-i18n="sv01"><i>01</i>Web design criativo</summary><p data-i18n="sp01">Sites com direção de arte própria: conceito, grid, tipografia e cor criados para a marca, não adaptados de um template.</p></details>
-      <details><summary data-i18n="sv02"><i>02</i>Experiências interativas</summary><p data-i18n="sp02">Páginas que respondem ao visitante — cursor, scroll e toque pensados como parte da história.</p></details>
-      <details><summary data-i18n="sv03"><i>03</i>Design UI / UX</summary><p data-i18n="sp03">Hierarquia e caminhos de leitura claros, componentes e estados, desenhados separadamente para desktop e mobile.</p></details>
-      <details><summary data-i18n="sv04"><i>04</i>Landing pages</summary><p data-i18n="sp04">Páginas de campanha e editoriais que explicam bem um assunto — da segurança industrial aos dados de uma cidade.</p></details>
-      <details><summary data-i18n="sv05"><i>05</i>Sites guiados por motion</summary><p data-i18n="sp05">Timing, easing e transições planejados como uma peça de motion, para que o movimento guie em vez de decorar.</p></details>
-      <details><summary data-i18n="sv06"><i>06</i>Desenvolvimento criativo</summary><p data-i18n="sp06">Protótipos de motion e interação no navegador — WebGL, sequências de scroll e tipografia cinética — para provar uma ideia antes de ir ao ar.</p></details>
+      <details><summary data-i18n="sv01"><i>01</i>Web design criativo</summary><p data-i18n="sp01">Sites com direção de arte própria: conceito, grid, tipografia e cor criados para a marca, não adaptados de um template</p></details>
+      <details><summary data-i18n="sv02"><i>02</i>Experiências interativas</summary><p data-i18n="sp02">Páginas que respondem ao visitante — cursor, scroll e toque pensados como parte da história</p></details>
+      <details><summary data-i18n="sv03"><i>03</i>Design UI / UX</summary><p data-i18n="sp03">Hierarquia e caminhos de leitura claros, componentes e estados, desenhados separadamente para desktop e mobile</p></details>
+      <details><summary data-i18n="sv04"><i>04</i>Landing pages</summary><p data-i18n="sp04">Páginas de campanha e editoriais que explicam bem um assunto — da segurança industrial aos dados de uma cidade</p></details>
+      <details><summary data-i18n="sv05"><i>05</i>Sites guiados por motion</summary><p data-i18n="sp05">Timing, easing e transições planejados como uma peça de motion, para que o movimento guie em vez de decorar</p></details>
+      <details><summary data-i18n="sv06"><i>06</i>Desenvolvimento criativo</summary><p data-i18n="sp06">Protótipos de motion e interação no navegador — WebGL, sequências de scroll e tipografia cinética — para provar uma ideia antes de ir ao ar</p></details>
     </div>
   </section>
 
@@ -153,12 +156,12 @@ document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedi
     <p class="tag" data-i18n="t4">04 — Sobre</p>
     <img class="portrait" src="/webdesign/media/about.jpg" alt="Retrato do designer por trás da Santorinni" data-i18n-alt="alt" width="715" height="669" loading="lazy">
     <div class="bio">
-      <h2 id="about-h" class="reveal" data-i18n="h2d"><span>Web designer criativo</span> <span>&amp; motion designer.</span></h2>
-      <p class="big" data-i18n="big">Venho do motion — storytelling visual, motion graphics, edição de vídeo e produção criativa. Desenho para a web do mesmo jeito: uma página é uma sequência, um scroll é um corte, uma interação é um keyframe.</p>
+      <h2 id="about-h" class="reveal" data-i18n="h2d"><span>Web designer criativo</span> <span>&amp; motion designer</span></h2>
+      <p class="big" data-i18n="big">Venho do motion — storytelling visual, motion graphics, edição de vídeo e produção criativa. Desenho para a web do mesmo jeito: uma página é uma sequência, um scroll é um corte, uma interação é um keyframe</p>
       <ul class="pillars">
-        <li data-i18n="pi1"><b>Timing</b>O que aparece primeiro, o que espera, o que prende o olhar.</li>
-        <li data-i18n="pi2"><b>Hierarquia</b>Uma ideia por tela, construída com tipografia e espaço.</li>
-        <li data-i18n="pi3"><b>Movimento</b>Movimento que explica, nunca só decora.</li>
+        <li data-i18n="pi1"><b>Timing</b>O que aparece primeiro, o que espera, o que prende o olhar</li>
+        <li data-i18n="pi2"><b>Hierarquia</b>Uma ideia por tela, construída com tipografia e espaço</li>
+        <li data-i18n="pi3"><b>Movimento</b>Movimento que explica, nunca só decora</li>
       </ul>
       <a class="more" href="/" data-i18n="mw">Ver meu trabalho de motion ↗</a>
     </div>
@@ -167,7 +170,7 @@ document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedi
   <!-- 05 CONTACT -->
   <section class="sec contact" id="contact" aria-labelledby="contact-h">
     <p class="tag" data-i18n="t5">05 — Contato</p>
-    <h2 id="contact-h" class="reveal" data-i18n="h2e"><span>Vamos fazer</span> <span class="o">algo diferente.</span></h2>
+    <h2 id="contact-h" class="reveal" data-i18n="h2e"><span>Vamos fazer</span> <span class="o">algo diferente</span></h2>
     <div class="reach">
       <a class="mail" href="mailto:contact@santorinni.net">contact@santorinni.net</a>
       <button class="copy" type="button">Copiar e-mail</button>
@@ -182,6 +185,7 @@ document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedi
 </main>
 
 <script src="/webdesign/ui.js"></script>
-<script src="/webdesign/dots.js" defer></script>
+<a class="fab" href="/" aria-label="Ir para o site principal de motion" data-i18n-aria="fabl"><span class="px" aria-hidden="true"></span><span data-i18n="fab">Motion</span><b aria-hidden="true">↗</b></a>
+<script src="/webdesign/voxel.js" defer></script>
 </body>
 </html>

@@ -4,12 +4,12 @@
   // ---------- language: Portuguese is written in the page; English lives here ----------
   const EN = {
     skip:'Skip to content', home:'Santorinni Web Design, home', disc:'Web Design<br>Interaction — Motion', nav:'Main',
-    n1:'<i>01</i>Clients', n2:'<i>02</i>Works', n3:'<i>03</i>Services', n4:'<i>04</i>About', n5:'<i>05</i>Contact',
+    n1:'<i>01</i>Clients', n2:'<i>02</i>Works', n3:'<i>03</i>Services', n4:'<i>04</i>About', n5:'<i>05</i>Contact', n6:'<i>↗</i>Motion site', fab:'Motion', fabl:'Go to the main motion website', who:'Web designer &amp; motion designer',
     h1a:'<span class="w">The</span> <span class="w">web</span> <span class="w">is</span>',
-    h1b:'<span class="w">a</span> <span class="w o">creative</span>', h1c:'<span class="w">space.</span>',
+    h1b:'<span class="w">a</span> <span class="w o">creative</span>', h1c:'<span class="w">space</span>',
     cta1:'See selected work', cta2:'Start a project',
     m1:'01 Clients', m2:'02 Works', m3:'03 Services', m4:'04 About', m5:'05 Contact',
-    t1:'01 — Selected clients', h2a:'<span>Brands behind the</span> <span>landing pages I designed.</span>',
+    t1:'01 — Selected clients', h2a:'<span>Brands behind the</span> <span>landing pages I designed</span>',
     s1:'Petrochemical industry', s2:'Digital banking', s3:'Automotive', s4:'Public sector',
     unp:'Landing page · Unpublished', pub:'Landing page · Published',
     t2:'02 — Selected works', h2b:'Selected works',
@@ -17,31 +17,31 @@
     vb:'Scroll-through of the Braskem landing page', vc:'Scroll-through of the Cora landing page',
     em1:'70 years in Greater ABC', em2:'The safest-city recipe', em3:'Flare: technology for industrial safety', em4:'The courage that moves Greater ABC',
     dc:'Client', dk:'Category', dr:'Role', role:'Visual design: art direction, layout, typography, UI', pb:'Published', up:'Unpublished',
-    p1:'An editorial page on seven decades of the São Bernardo do Campo plant — history, training and engineering told through big numerals and timeline storytelling.',
-    p2:"Institutional communication made clear: the city's integrated security model organised into data blocks, charts and an accessible reading path.",
-    p3:"A technical subject made approachable: how the flare systems at Braskem's units work, with spec rows, diagrams and a FAQ in a brand-aligned system.",
-    p4:"Visual storytelling for entrepreneurs: Cora's brand language translated into a page of stories, numbers and services.",
+    p1:'An editorial page on seven decades of the São Bernardo do Campo plant — history, training and engineering told through big numerals and timeline storytelling',
+    p2:"Institutional communication made clear: the city's integrated security model organised into data blocks, charts and an accessible reading path",
+    p3:"A technical subject made approachable: how the flare systems at Braskem's units work, with spec rows, diagrams and a FAQ in a brand-aligned system",
+    p4:"Visual storytelling for entrepreneurs: Cora's brand language translated into a page of stories, numbers and services",
     live:'Visit the live page ↗', prev:'Not published — preview only',
-    t3:'03 — Services', h2c:'<span>What I design</span> <span>for the web.</span>',
-    sv01:'<i>01</i>Creative web design', sp01:'Websites with an art direction of their own: concept, grid, typography and colour built for the brand, not adapted from a template.',
-    sv02:'<i>02</i>Interactive experiences', sp02:'Pages that answer the visitor — cursor, scroll and touch behaviours designed as part of the story.',
-    sv03:'<i>03</i>UI / UX design', sp03:'Clear hierarchy and reading paths, components and states, designed for desktop and mobile separately.',
-    sv04:'<i>04</i>Landing pages', sp04:'Campaign and editorial pages that explain one subject well — from industrial safety to city data.',
-    sv05:'<i>05</i>Motion-driven websites', sp05:'Timing, easing and transitions planned like a motion piece, so the movement guides instead of decorating.',
-    sv06:'<i>06</i>Creative development', sp06:'Motion and interaction prototypes in the browser — WebGL, scroll sequences and kinetic type — to prove an idea before it ships.',
-    t4:'04 — About', alt:'Portrait of the designer behind Santorinni', h2d:'<span>Creative web designer</span> <span>&amp; motion designer.</span>',
-    big:'I come from motion — visual storytelling, motion graphics, video editing and creative production. I design for the web the same way: a page is a sequence, a scroll is a cut, an interaction is a keyframe.',
-    pi1:'<b>Timing</b>What appears first, what waits, what holds the eye.', pi2:'<b>Hierarchy</b>One idea a screen, set with type and space.', pi3:'<b>Movement</b>Motion that explains, never just decorates.',
-    mw:'See my motion work ↗', t5:'05 — Contact', h2e:'<span>Let\'s make</span> <span class="o">something different.</span>',
+    t3:'03 — Services', h2c:'<span>What I design</span> <span>for the web</span>',
+    sv01:'<i>01</i>Creative web design', sp01:'Websites with an art direction of their own: concept, grid, typography and colour built for the brand, not adapted from a template',
+    sv02:'<i>02</i>Interactive experiences', sp02:'Pages that answer the visitor — cursor, scroll and touch behaviours designed as part of the story',
+    sv03:'<i>03</i>UI / UX design', sp03:'Clear hierarchy and reading paths, components and states, designed for desktop and mobile separately',
+    sv04:'<i>04</i>Landing pages', sp04:'Campaign and editorial pages that explain one subject well — from industrial safety to city data',
+    sv05:'<i>05</i>Motion-driven websites', sp05:'Timing, easing and transitions planned like a motion piece, so the movement guides instead of decorating',
+    sv06:'<i>06</i>Creative development', sp06:'Motion and interaction prototypes in the browser — WebGL, scroll sequences and kinetic type — to prove an idea before it ships',
+    t4:'04 — About', alt:'Portrait of the designer behind Santorinni', h2d:'<span>Creative web designer</span> <span>&amp; motion designer</span>',
+    big:'I come from motion — visual storytelling, motion graphics, video editing and creative production. I design for the web the same way: a page is a sequence, a scroll is a cut, an interaction is a keyframe',
+    pi1:'<b>Timing</b>What appears first, what waits, what holds the eye', pi2:'<b>Hierarchy</b>One idea a screen, set with type and space', pi3:'<b>Movement</b>Motion that explains, never just decorates',
+    mw:'See my motion work ↗', t5:'05 — Contact', h2e:'<span>Let\'s make</span> <span class="o">something different</span>',
     ft:'Web design — Interaction — Motion', top:'Back to top ↑',
   };
   const UI = {
     pt:{ night:'Noite', day:'Dia', toNight:'Ativar modo noturno', toDay:'Ativar modo diurno', play:'Reproduzir vídeo', pause:'Pausar vídeo',
          copy:'Copiar e-mail', copied:'Copiado', menu:'Menu', close:'Fechar', other:'EN', otherLabel:'Switch to English', otherLang:'en',
-         desc:'Santorinni — web design criativo, interação e sites guiados por motion.' },
+         desc:'Santorinni — web design criativo, interação e sites guiados por motion' },
     en:{ night:'Night', day:'Day', toNight:'Switch to night mode', toDay:'Switch to day mode', play:'Play video', pause:'Pause video',
          copy:'Copy email', copied:'Copied', menu:'Menu', close:'Close', other:'PT', otherLabel:'Mudar para português', otherLang:'pt-BR',
-         desc:'Santorinni — creative web design, interaction and motion-driven websites.' },
+         desc:'Santorinni — creative web design, interaction and motion-driven websites' },
   };
   const PT = {}, PTA = {};
   document.querySelectorAll('[data-i18n]').forEach(e => PT[e.dataset.i18n] = e.innerHTML);
@@ -97,7 +97,7 @@
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
   // header turns paper-coloured over the burgundy bands
-  const bar = document.querySelector('.bar'), dark = [...document.querySelectorAll('.hero,.services,.contact')];
+  const bar = document.querySelector('.bar'), dark = [...document.querySelectorAll('.hero,.works,.services,.contact')];
   const barTone = () => bar.classList.toggle('inv', dark.some(s => { const r = s.getBoundingClientRect(); return r.top < 40 && r.bottom > 40; }));
   addEventListener('scroll', barTone, { passive: true }); barTone();
 
@@ -106,6 +106,7 @@
   const clips = [...works.querySelectorAll('.clips span')], count = works.querySelector('.count b'), pp = works.querySelector('.pp');
   let active = -1, paused = reduced;
   const vids = items.map(w => w.querySelector('video'));
+  items.forEach((w, k) => w.style.setProperty('--i', k)); // place in the 3D room
   if (reduced) vids.forEach(v => v.controls = true);
   const play = v => { if (!paused) { v.preload = 'auto'; v.play().catch(() => {}); } };
   function setActive(i) {
@@ -114,6 +115,7 @@
     items.forEach((w, k) => { w.classList.toggle('on', k === i); w.inert = k !== i; if (k !== i) vids[k].pause(); });
     clips.forEach((c, k) => c.classList.toggle('done', k < i));
     count.textContent = String(i + 1).padStart(2, '0');
+    works.style.setProperty('--pos', i);
   }
   function stage() {
     if (!desktop.matches) return;
