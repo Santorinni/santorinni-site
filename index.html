@@ -21,7 +21,7 @@
 body{margin:0;background:#080808}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit}
-.nav a.l{transition:color .3s}.nav a.l:hover{color:#fff}
+.nav a.l{transition:color .3s}.wd-nav{display:inline-flex;align-items:center;gap:7px}.wd-nav>span:first-child{font:500 13px ui-monospace,Consolas,monospace;color:#a78bfa;transition:letter-spacing .3s}.wd-nav:hover>span:first-child{letter-spacing:.12em}.nav a.l:hover{color:#fff}
 
 .cta{transition:background .3s,color .3s,border-color .3s}
 .cta:hover{background:#8B5CF6;border-color:#8B5CF6;color:#080808}
@@ -572,8 +572,11 @@ button{font-family:inherit}
 .svc{transition:padding-left .4s,color .3s}.svc:hover{padding-left:24px}.svc:hover .n{color:#8B5CF6}
 .sw{transition:border-color .3s,background .3s}.sw:hover{border-color:#8B5CF6;background:#24133D}
 .big a{transition:color .3s}.big a:hover{color:#8B5CF6}
+@media(max-width:359px){.nav .wd-nav{display:none!important}}
 @media(max-width:860px){
   .nav .l,.nav .hm{display:none}
+  .nav .wd-nav{display:inline-flex;justify-content:center;min-width:44px;min-height:44px;margin-right:-34px}
+  .wd-nav-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .two{grid-template-columns:1fr!important}
   .pad{padding-left:24px!important;padding-right:24px!important}
   .pad{padding-left:24px!important;padding-right:24px!important}
@@ -651,6 +654,7 @@ button{font-family:inherit}
 <a href="#top" aria-label="{{t.homeLabel}}"><img src="./assets/824a519f35cd5e15fba4c89230425193.png" alt="Santorinni" style="height:56px;width:auto;display:block"></a>
 <div style="display:flex;align-items:center;gap:36px;font-size:14px;color:#A1A1AA">
 <sc-for list="{{nav}}" as="n" hint-placeholder-count="5"><a class="l" href="{{n.href}}">{{n.label}}</a></sc-for>
+<a class="l wd-nav" href="./webdesign/"><span aria-hidden="true">&lt;/&gt;</span><span class="wd-nav-text">Web Design</span></a>
 <a href="https://api.whatsapp.com/send?phone=5511963166428" target="_blank" rel="noopener noreferrer" class="cta hm">
   {{t.work}}
 </a>
@@ -669,6 +673,7 @@ button{font-family:inherit}
 </div>
 </div>
 </nav>
+<a class="wd-fab" href="./webdesign/" aria-label="Web Design"><span class="wd-fab-icon" aria-hidden="true">&lt;/&gt;</span><span class="wd-fab-code" aria-hidden="true">&lt;<b>a</b> <i>href</i>=<em>"/webdesign"</em>&gt;<span>Web Design</span>&lt;/<b>a</b>&gt;</span></a>
 
 <sc-if value="{{heroStudio}}">
 <header id="top" class="pad studio-hero">
@@ -796,14 +801,7 @@ button{font-family:inherit}
 
 
 
-<div class="pad wd-strip">
- <a class="wd-link" href="./webdesign/">
-  <span class="wd-code" aria-hidden="true"><span class="wd-type"><span class="wd-tag">&lt;<b>a</b> <i>href</i>=<em>"/webdesign"</em>&gt;</span><span>Web Design</span><span class="wd-tag">&lt;/<b>a</b>&gt;</span></span></span>
-  <span class="wd-label">{{t.sites}} <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h14M10 3l6 6-6 6"></path></svg></span>
- </a>
-</div>
-
-<section id="about" class="pad" style="padding:120px 64px 0">
+<section id="about" class="pad" style="padding:200px 64px 0">
   <div class="two" style="display:grid;grid-template-columns:1fr 2fr;gap:64px">
 
     <div class="reveal-left">
@@ -877,7 +875,7 @@ dictionaries() {
     'en': {
       langLabel: 'Language', homeLabel: 'Santorinni — back to top',
       nav: ['Work', 'About', 'Services', 'Contact'],
-      work: "Let's Work Together", explore: 'Explore My Work', sites: 'See My Websites',
+      work: "Let's Work Together", explore: 'Explore My Work',
       heroRole: 'Motion Designer & Video Editor',
       heroTag: 'Bringing ideas to life through motion and storytelling.',
       slogan: 'CREATIVITY. PRECISION. MOTION.',
@@ -902,7 +900,7 @@ dictionaries() {
     'pt-BR': {
       langLabel: 'Idioma', homeLabel: 'Santorinni — voltar ao topo',
       nav: ['Trabalhos', 'Sobre', 'Serviços', 'Contato'],
-      work: 'Vamos Trabalhar Juntos', explore: 'Ver Meus Trabalhos', sites: 'Ver Meus Sites',
+      work: 'Vamos Trabalhar Juntos', explore: 'Ver Meus Trabalhos',
       heroRole: 'Motion Designer e Editor de Vídeo',
       heroTag: 'Dando vida às ideias',
       slogan: 'CRIATIVIDADE. PRECISÃO. MOVIMENTO.',
@@ -945,9 +943,11 @@ componentDidMount() {
   this.setupWorkReveal();
   this.setupGalleryEntrances();
   this.setupHeroPortrait();
+  this.setupFloatingLink();
 }
 
 componentWillUnmount() {
+  if (this.fabObserver) this.fabObserver.disconnect();
   if (this.destroyHeroPortrait) this.destroyHeroPortrait();
   if (this.galleryEntranceObserver) this.galleryEntranceObserver.disconnect();
   if (this.galleryMotionQuery && this.cancelGalleryEntrances) {
@@ -1045,6 +1045,14 @@ setupWorkVideos() {
   });
 }
 
+// The floating </> link stays out of the way while the hero is on screen.
+setupFloatingLink() {
+  const fab = document.querySelector('.wd-fab'), hero = document.querySelector('#top');
+  if (!fab || !hero || !('IntersectionObserver' in window)) return;
+  this.fabObserver = new IntersectionObserver(([entry]) => fab.classList.toggle('is-away', entry.isIntersecting), { threshold: 0.35 });
+  this.fabObserver.observe(hero);
+}
+
 setupHeroPortrait() {
   const hero = document.querySelector('.portrait-hero');
   if (!hero) return;
@@ -1111,7 +1119,7 @@ setupGalleryEntrances() {
 }
 
 setupWorkReveal() {
-const cards = document.querySelectorAll('.wd-link, .work-card, .reveal, .reveal-video, .reveal-left, .reveal-right, .service-reveal, .tool-reveal, .contact-reveal');
+const cards = document.querySelectorAll('.work-card, .reveal, .reveal-video, .reveal-left, .reveal-right, .service-reveal, .tool-reveal, .contact-reveal');
 
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
