@@ -9,12 +9,14 @@
 <script src="./vendor/react-dom.js"></script>
 <script src="./support.js"></script>
 <link rel="stylesheet" href="./assets/work-showcase.css">
+<link rel="stylesheet" href="./assets/hero-portrait.css">
+<link rel="stylesheet" href="./assets/hero-studio.css">
 </head>
 <body>
 <x-dc>
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,600;12..96,800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,600;12..96,800&amp;family=Mrs+Saint+Delafield&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#080808}
 a{color:inherit;text-decoration:none}
@@ -668,33 +670,44 @@ button{font-family:inherit}
 </div>
 </nav>
 
-<header id="top" class="pad" style="position:relative;min-height:880px;padding:0 64px 64px;display:flex;flex-direction:column;justify-content:flex-end;box-sizing:border-box">
-<div style="position:absolute;right:-8%;top:8%;width:640px;height:640px;border-radius:50%;background:#24133D;opacity:.55;filter:blur(2px)"></div>
-
-<svg
-  class="s-draw hero-s"
-  xmlns="http://www.w3.org/2000/svg"
-  viewBox="-50 -50 722 881"
-  role="img"
-  aria-label="Santorinni"
->
-  <path class="s-draw__a" pathLength="1" d="M433.0 7.1 L450.0 8.8 L458.0 10.7 L466.0 13.5 L471.0 15.9 L572.0 76.1 L579.9 82.1 L583.4 86.0 L586.0 90.0 L588.5 96.0 L589.8 102.0 L589.5 107.0 L588.2 113.0 L586.1 118.0 L583.5 122.0 L579.0 126.8 L574.0 130.6 L559.0 138.7 L545.0 145.4 L477.0 180.7 L401.0 218.7 L342.0 247.2 L280.0 276.3 L214.0 308.7 L186.0 321.8 L177.1 326.5 L174.9 328.5 L174.2 331.0 L174.9 332.7 L179.0 336.4 L291.0 399.5 L296.5 403.6 L301.1 409.0 L303.8 415.0 L304.9 422.0 L304.9 501.0 L303.8 506.0 L301.9 510.0 L297.9 514.8 L294.0 517.6 L290.0 518.7 L283.0 518.9 L279.0 518.4 L274.0 516.3 L67.0 402.0 L54.0 392.7 L47.0 386.8 L41.2 381.0 L28.7 365.0 L24.9 359.0 L19.0 348.0 L14.8 338.0 L12.2 330.0 L9.0 317.0 L7.3 306.0 L7.1 284.0 L9.4 270.0 L12.0 260.0 L16.5 247.0 L25.6 229.0 L30.7 221.0 L37.5 212.0 L53.0 196.3 L64.0 187.7 L82.0 176.7 L280.0 75.7 L315.0 57.3 L399.0 14.4 L407.0 11.4 L415.0 9.2 L421.0 8.2Z"/>
-  <path class="s-draw__b" pathLength="1" d="M158.0 773.9 L151.0 773.1 L142.0 770.9 L132.0 766.7 L35.0 712.1 L29.0 708.5 L25.3 705.6 L22.3 702.0 L19.9 698.0 L18.0 693.0 L17.3 689.0 L17.5 685.0 L19.1 679.0 L21.1 675.0 L24.2 671.0 L28.0 667.5 L32.0 664.8 L53.0 654.3 L103.0 630.7 L150.0 607.8 L308.0 533.2 L380.0 498.7 L466.9 455.6 L469.4 453.5 L470.5 451.0 L470.0 449.3 L468.7 447.7 L466.0 445.6 L450.0 436.0 L438.0 429.6 L362.0 385.4 L356.4 381.4 L352.9 377.0 L350.2 371.0 L349.1 365.0 L349.1 283.0 L349.9 278.0 L352.1 273.0 L355.2 269.3 L359.0 266.7 L364.0 265.2 L370.0 265.2 L376.0 266.6 L382.0 269.3 L513.0 345.5 L555.0 370.4 L568.0 379.6 L581.9 392.0 L586.1 397.0 L593.3 407.0 L599.4 417.0 L604.6 428.0 L608.0 437.0 L611.1 447.0 L613.1 457.0 L614.8 472.0 L615.0 478.0 L612.7 498.0 L609.6 512.0 L606.8 521.0 L601.6 534.0 L598.2 541.0 L592.9 550.0 L586.1 560.0 L572.0 575.9 L563.0 583.5 L555.0 589.5 L537.0 600.2 L489.0 623.3 L406.0 664.2 L193.0 767.7 L186.0 770.6 L179.0 772.5 L170.0 773.9Z"/>
-</svg>
-<p class="r1" style="position:relative;margin:0 0 24px;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:#8B5CF6">{{t.heroRole}}</p>
-<h1 class="r2" style="position:relative;margin:0;font-weight:800;font-size:clamp(56px,13vw,200px);line-height:.88;letter-spacing:-.04em">SANTORINNI</h1>
-<div class="r3" style="position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px;margin-top:48px">
-<p style="margin:0;max-width:420px;font-size:22px;font-weight:300;color:#D4D4D8">{{t.heroTag}}</p>
-<div style="display:flex;gap:16px;flex-wrap:wrap">
-<a class="cta" href="#work" style="background:#F4F4F5;color:#080808;border:1px solid #F4F4F5;border-radius:999px;padding:16px 28px;font-weight:600">{{t.explore}}</a>
-<a class="cta ghost" href="https://wa.me/5511963166428" target="_blank" rel="noopener noreferrer" style="border:1px solid #3F3F46;border-radius:999px;padding:16px 28px">{{t.work}}</a>
-</div>
-</div>
-<div class="r3" style="position:relative;margin-top:56px;height:28px;border-top:1px solid #27272A;background:repeating-linear-gradient(90deg,#3F3F46 0 1px,transparent 1px 24px) 0 0/100% 10px no-repeat">
-<div class="head" style="position:absolute;top:-6px;width:1px;height:34px;background:#8B5CF6"></div>
-<span style="position:absolute;right:0;top:12px;font-size:11px;letter-spacing:.2em;color:#71717A">{{t.slogan}}</span>
-</div>
+<sc-if value="{{heroStudio}}">
+<header id="top" class="pad studio-hero">
+ <div class="studio-reel" aria-hidden="true"><div class="studio-ring"><sc-for list="{{heroReel}}" as="f"><img class="studio-card" src="{{f.poster}}" style="--i:{{f.i}}" alt="" draggable="false"></sc-for></div></div>
+ <img class="studio-photo" src="./assets/images/hero-studio-perfil.webp" alt="{{studioAlt}}" width="1408" height="1136" fetchpriority="high" draggable="false">
+ <div class="studio-intro r1">
+  <h1 class="studio-title"><span class="studio-eyebrow">SANTORINNI</span> <span class="studio-role">{{t.heroRole}}</span></h1>
+  <div class="studio-actions">
+   <a class="studio-primary" href="#work"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h14M10 3l6 6-6 6"></path></svg>{{t.explore}}</a>
+   <a class="studio-secondary" href="https://wa.me/5511963166428" target="_blank" rel="noopener noreferrer">{{t.work}}</a>
+  </div>
+ </div>
+ <div class="studio-side r3"><p class="studio-quote" hidden>{{t.heroTag}}</p><p class="studio-sign" aria-hidden="true">Matheus Lopes</p></div>
 </header>
+</sc-if>
+<sc-if value="{{hero3d}}">
+<header id="top" class="pad portrait-hero">
+ <div class="portrait-glow" aria-hidden="true"></div>
+ <p class="portrait-role r1">{{t.heroRole}}</p>
+ <h1 class="portrait-title">SANTORINNI</h1>
+ <div class="portrait-scene">
+  <div class="portrait-entrance">
+   <button type="button" class="portrait-interactive" aria-label="{{portraitAction}}">
+    <img class="portrait-image" src="./assets/images/hero-head-poster.webp" alt="{{portraitAlt}}" width="1200" height="1200" loading="lazy" draggable="false">
+    <canvas class="portrait-canvas" aria-hidden="true"></canvas>
+   </button>
+  </div>
+  <div class="portrait-shadow" aria-hidden="true"></div>
+ </div>
+ <div class="portrait-bottom r3">
+  <p class="portrait-tag">{{t.heroTag}}</p>
+  <div class="portrait-actions">
+   <a class="cta portrait-primary" href="#work">{{t.explore}}</a>
+   <a class="cta ghost portrait-secondary" href="https://wa.me/5511963166428" target="_blank" rel="noopener noreferrer">{{t.work}}</a>
+  </div>
+ </div>
+ <div class="portrait-timeline r3"><div class="head"></div><span>{{t.slogan}}</span></div>
+</header>
+</sc-if>
 
 <section id="showreel" class="pad" hidden style="padding:140px 64px 0">
 <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:32px"><h2 class="reveal" style="margin:0;font-size:14px;letter-spacing:.28em;text-transform:uppercase;font-weight:400;color:#A1A1AA">Showreel</h2><span style="font-size:14px;color:#71717A">2026</span></div>
@@ -884,7 +897,7 @@ dictionaries() {
       nav: ['Trabalhos', 'Sobre', 'Serviços', 'Contato'],
       work: 'Vamos Trabalhar Juntos', explore: 'Ver Meus Trabalhos',
       heroRole: 'Motion Designer e Editor de Vídeo',
-      heroTag: 'Dando vida às ideias por meio do movimento e da narrativa.',
+      heroTag: 'Dando vida às ideias',
       slogan: 'CRIATIVIDADE. PRECISÃO. MOVIMENTO.',
       reelSoon: 'SHOWREEL — VÍDEO EM BREVE', reelEmbed: '', play: 'Reproduzir showreel',
       workTitle: 'Projetos em Destaque',
@@ -924,9 +937,11 @@ componentDidMount() {
   this.setupWorkVideos();
   this.setupWorkReveal();
   this.setupGalleryEntrances();
+  this.setupHeroPortrait();
 }
 
 componentWillUnmount() {
+  if (this.destroyHeroPortrait) this.destroyHeroPortrait();
   if (this.galleryEntranceObserver) this.galleryEntranceObserver.disconnect();
   if (this.galleryMotionQuery && this.cancelGalleryEntrances) {
     this.galleryMotionQuery.removeEventListener('change', this.cancelGalleryEntrances);
@@ -1021,6 +1036,22 @@ setupWorkVideos() {
   document.querySelectorAll('[data-work-video]').forEach(video => {
     this.workObserver.observe(video);
   });
+}
+
+setupHeroPortrait() {
+  const hero = document.querySelector('.portrait-hero');
+  if (!hero) return;
+  let destroyed = false;
+  this.destroyHeroPortrait = () => { destroyed = true; };
+  // The poster image stays in place if WebGL or the model is unavailable.
+  const script = document.createElement('script');
+  script.src = './assets/hero-head.js';
+  script.onload = () => {
+    if (destroyed) return;
+    try { this.destroyHeroPortrait = window.HeroHead.mountHeroHead(hero); }
+    catch (error) { console.warn('Hero 3D unavailable:', error); }
+  };
+  document.head.append(script);
 }
 
 setupGalleryEntrances() {
@@ -1231,10 +1262,19 @@ const verticalWorks = works.filter(p => p.orientation === 'vertical').map((p, i)
     openReel: () => { if (Date.now() > (this.reelSuppressClickUntil || 0)) p.open(); }
   };
 });
+// Troque para true para voltar à hero com a cabeça 3D.
+const hero3d = false;
+
 const moveReel = direction => this.setState({ reelIndex: Math.max(0, Math.min(verticalWorks.length - 1, this.state.reelIndex + direction)) });
 
   return {
     t: d,
+    hero3d,
+    heroStudio: !hero3d,
+    heroReel: [...horizontalWorks, ...horizontalWorks].map((p, i) => ({ poster: p.poster, i })),
+    studioAlt: code === 'pt-BR' ? 'Retrato de Matheus Lopes' : 'Portrait of Matheus Lopes',
+    portraitAction: code === 'pt-BR' ? 'Animar meu retrato' : 'Animate my portrait',
+    portraitAlt: code === 'pt-BR' ? 'Retrato estilizado de Matheus Lopes' : 'Stylized portrait of Matheus Lopes',
     reelGalleryLabel: code === 'pt-BR' ? 'Galeria de vídeos verticais' : 'Vertical video gallery',
     reelAtStart: this.state.reelIndex === 0,
     reelAtEnd: this.state.reelIndex === verticalWorks.length - 1,

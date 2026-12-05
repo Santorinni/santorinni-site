@@ -1,0 +1,40 @@
+.studio-hero{--u:1vw;position:relative;box-sizing:border-box;isolation:isolate;display:flex;align-items:flex-end;justify-content:space-between;gap:32px;min-height:max(640px,100svh);padding:110px 64px 52px;overflow:hidden;background:radial-gradient(90% 62% at 50% 0,#35175f 0,#180b2b 48%,transparent 100%),#080808}
+.studio-hero::after{content:"";position:absolute;inset:45% 0 0;z-index:-1;pointer-events:none;background:linear-gradient(transparent,rgba(8,8,8,.62) 60%,#080808)}
+
+/* The camera sits inside the ring, so side cards are closer and larger than the centre ones. */
+.studio-reel{position:absolute;inset:0;z-index:-3;perspective:calc(60*var(--u));perspective-origin:50% 33%;animation:studio-fade 1.6s .2s both}
+.studio-ring,.studio-card{position:absolute;left:50%;top:33%;transform-style:preserve-3d}
+.studio-ring{width:0;height:0;animation:studio-spin 70s linear infinite}
+.studio-card{top:0;left:0;width:calc(34*var(--u));height:calc(19.125*var(--u));margin:calc(-9.56*var(--u)) 0 0 calc(-17*var(--u));border-radius:calc(1*var(--u));object-fit:cover;backface-visibility:hidden;transform:rotateY(calc(var(--i)*36deg)) translateZ(calc(-60*var(--u)))}
+@keyframes studio-spin{from{transform:translateZ(calc(20*var(--u))) rotateY(0)}to{transform:translateZ(calc(20*var(--u))) rotateY(360deg)}}
+@keyframes studio-fade{from{opacity:0}}
+
+.studio-photo{position:absolute;z-index:-2;bottom:0;left:50%;height:min(89%,78vw);width:auto;max-width:none;translate:-50% 0;filter:drop-shadow(0 0 50px rgba(8,8,8,.55))}
+
+.studio-title{margin:0;font-weight:400;color:#fff}
+.studio-eyebrow{display:block;margin-bottom:18px;font:400 13px/1 ui-monospace,Consolas,monospace;letter-spacing:.14em;color:#d4d4d8}
+.studio-role{display:block;max-width:9.5em;font-weight:600;font-size:clamp(34px,4.1vw,66px);line-height:1.02;letter-spacing:-.04em;text-wrap:balance}
+.studio-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:30px}
+.studio-actions a{font-size:16px;color:#fff;text-decoration:none}
+.studio-actions .studio-primary{display:inline-flex;align-items:center;gap:14px;padding:6px 24px 6px 6px;border-radius:99px;background:#fff;color:#080808;font-weight:600;transition:background .3s}
+.studio-primary svg{width:40px;height:40px;padding:11px;border-radius:50%;background:#080808;color:#fff;box-sizing:border-box}
+.studio-primary:hover{background:#c4b5fd}
+.studio-secondary{padding:12px 0;text-decoration:underline!important;text-decoration-color:#a78bfa!important;text-underline-offset:6px}
+.studio-actions a:focus-visible{outline:2px solid #c4b5fd;outline-offset:4px}
+
+.studio-side{max-width:310px;text-align:right}
+.studio-quote{margin:0;font-weight:400;font-size:clamp(18px,1.5vw,24px);line-height:1.3;letter-spacing:-.01em;color:transparent;background:linear-gradient(90deg,#fff 45%,#8b8494 60%) 100% 0/250% 100%;-webkit-background-clip:text;background-clip:text;animation:studio-read 2.4s 1s ease-out both}
+@keyframes studio-read{to{background-position:0 0}}
+.studio-sign{margin:16px 0 0;padding:0 8px;font:400 54px/1 "Mrs Saint Delafield",cursive;color:#fff}
+
+@media (max-width:900px){
+ .studio-hero{--u:2vw;min-height:max(760px,100svh);flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:26px;padding-top:90px;padding-bottom:36px}
+ .studio-hero::after{inset:38% 0 0;background:linear-gradient(transparent,rgba(8,8,8,.82) 45%,#080808 85%)}
+ .studio-reel{perspective-origin:50% 27%}
+ .studio-ring{top:27%}
+ .studio-photo{height:auto;width:min(142vw,900px);top:13%;bottom:auto;-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}
+ .studio-side{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%;max-width:none;text-align:left}
+ .studio-sign{margin:0;font-size:42px;white-space:nowrap}
+}
+@media (max-width:600px){.studio-hero{--u:2.8vw}.studio-side{display:block}.studio-sign{margin-top:12px;padding:0}}
+@media (prefers-reduced-motion:reduce){.studio-hero *{animation:none!important}.studio-ring{transform:translateZ(calc(20*var(--u))) rotateY(18deg)}.studio-quote{background-position:0 0}}

@@ -1,0 +1,43 @@
+.portrait-hero { position:relative; isolation:isolate; box-sizing:border-box; min-height:800px; height:100svh; max-height:1080px; padding:128px 64px 36px; display:flex; flex-direction:column; overflow:hidden; }
+.portrait-role { position:relative; z-index:3; margin:0; font-size:13px; letter-spacing:.28em; text-transform:uppercase; color:#a78bfa; text-align:center; text-indent:.28em; }
+.portrait-title { position:relative; z-index:0; margin:22px 0 0; font-size:clamp(70px,14.7vw,240px); font-weight:800; letter-spacing:-.065em; line-height:.9; text-align:center; color:#bfc0cc; background:linear-gradient(180deg,#ececf4 5%,#86808f 100%); background-clip:text; -webkit-background-clip:text; -webkit-text-fill-color:transparent; animation:portrait-title-in 1s cubic-bezier(.16,1,.3,1) both; }
+.portrait-glow { position:absolute; z-index:-1; width:760px; height:600px; left:50%; top:46%; translate:-50% -50%; background:radial-gradient(ellipse,#4c286b30,transparent 65%); pointer-events:none; }
+.portrait-scene { position:absolute; left:50%; top:54%; translate:-50% -50%; width:min(54vw,73svh,700px); aspect-ratio:1; z-index:2; }
+.portrait-entrance { position:relative; z-index:1; animation:portrait-arrive 1.2s .15s cubic-bezier(.16,1,.3,1) both; }
+.portrait-interactive { display:block; width:100%; padding:0; border:0; border-radius:45%; background:none; cursor:pointer; position:relative; -webkit-tap-highlight-color:transparent; }
+.portrait-interactive:focus-visible { outline:2px solid #c4b5fd; outline-offset:10px; }
+.portrait-image { display:block; width:100%; height:auto; user-select:none; transition:opacity .45s .1s; }
+.portrait-canvas { position:absolute; inset:0; width:100%; height:100%; opacity:0; transition:opacity .35s; pointer-events:none; }
+[data-head=ready] .portrait-image { opacity:0; }
+[data-head=ready] .portrait-canvas { opacity:1; }
+.portrait-shadow { position:absolute; bottom:-12px; left:25%; width:50%; height:20px; background:#b38ae025; filter:blur(22px); border-radius:50%; }
+.portrait-bottom { position:relative; z-index:3; display:flex; justify-content:space-between; align-items:flex-end; gap:32px; margin-top:auto; pointer-events:none; }
+.portrait-tag { margin:0; max-width:300px; font-size:clamp(18px,1.6vw,22px); font-weight:300; color:#d4d4d8; pointer-events:auto; }
+.portrait-actions { display:flex; flex-direction:column; align-items:stretch; gap:12px; pointer-events:auto; }
+.portrait-actions a { display:block; border-radius:999px; padding:15px 28px; text-align:center; font-size:15px; }
+.portrait-primary { background:#f4f4f5; color:#080808; border:1px solid #f4f4f5; font-weight:600; }
+.portrait-secondary { border:1px solid #5b486f; background:#19121e99; }
+.portrait-timeline { display:none; position:relative; z-index:3; flex-shrink:0; height:28px; margin-top:38px; border-top:1px solid #27272a; background:repeating-linear-gradient(90deg,#3f3f46 0 1px,transparent 1px 24px) 0 0/100% 10px no-repeat; }
+.portrait-timeline .head { position:absolute; top:-6px; width:1px; height:34px; background:#8b5cf6; }
+.portrait-timeline > span { position:absolute; right:0; top:12px; font-size:11px; letter-spacing:.2em; color:#71717a; }
+@keyframes portrait-arrive { from { opacity:0; transform:translateY(60px) scale(.88); } to { opacity:1; transform:translateY(0) scale(1); } }
+@keyframes portrait-title-in { from { opacity:0; translate:0 24px; } to { opacity:1; translate:0 0; } }
+@media(max-width:1024px) {
+ .portrait-hero { min-height:780px; padding-top:130px; }
+ .portrait-scene { width:min(74vw,600px); top:50%; }
+ .portrait-tag { max-width:260px; }
+}
+@media(max-width:600px) {
+ .portrait-hero { min-height:850px; height:auto; padding-top:122px; padding-bottom:30px; }
+ .portrait-role { font-size:10px; letter-spacing:.17em; text-indent:.17em; }
+ .portrait-title { font-size:14.4vw; margin-top:28px; }
+ .portrait-scene { top:186px; translate:-50% 0; width:min(100vw,420px); }
+ .portrait-bottom { margin-top:390px; flex-direction:column; align-items:center; gap:24px; text-align:center; }
+ .portrait-tag { max-width:340px; font-size:18px; }
+ .portrait-actions { flex-direction:row; width:100%; justify-content:center; gap:10px; }
+ .portrait-actions a { padding:14px 16px; font-size:13px; flex:1; }
+ .portrait-timeline { margin-top:30px; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .portrait-hero *, .portrait-hero *::before { animation:none!important; transition:none!important; }
+}
