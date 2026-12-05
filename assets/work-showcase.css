@@ -92,6 +92,7 @@
  .cinema-controls { bottom:16px; }
  .tunnel-wall { height:64%; top:10%; gap:5px; opacity:.45; }
  .work-bottom { align-items:flex-start; flex-direction:column; }
+ .work-bottom .preview-toggle { align-self:center; }
  #work .drive-card.work-portfolio { margin-top:40px; }
  .tunnel-group { gap:5px; padding-right:5px; }
 }

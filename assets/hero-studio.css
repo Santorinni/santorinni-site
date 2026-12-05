@@ -40,6 +40,7 @@
  .studio-photo{height:auto;width:min(142vw,900px);top:13%;bottom:auto;-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}
  .studio-side{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%;max-width:none;text-align:left}
  .studio-sign{width:195px;margin:0}
+ #showreel{padding-top:64px!important}
 }
 @media (max-width:600px){.studio-hero{--u:2.8vw}.studio-side{display:block}.studio-sign{margin-top:12px}}
 @media (prefers-reduced-motion:reduce){.studio-hero *{animation:none!important}.studio-ring{transform:translateZ(calc(20*var(--u))) rotateY(18deg)}.studio-quote{background-position:0 0}}
